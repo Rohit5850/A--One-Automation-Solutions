@@ -2,56 +2,56 @@ import { useEffect, useRef, useState } from "react";
 
 const services = [
   {
-    icon: "🏠",
-    title: "Residential Wiring",
+    icon: "🖥️",
+    title: "PLC Programming",
     description:
-      "Complete home electrical wiring, rewiring of old systems, and new construction wiring — done safely to code.",
-    features: ["New Construction", "Rewiring", "Panel Upgrades"],
+      "Developing customized PLC logic for industrial machines and processes.",
+    features: ["Siemens PLC", "Delta PLC", "Allen Bradley PLC", "Process Automation"],
     color: "from-yellow-400/20 to-orange-400/10",
     border: "border-yellow-400/30",
   },
   {
-    icon: "🏢",
-    title: "Commercial Electrical",
+    icon: "📊",
+    title: "SCADA Development",
     description:
-      "Expert electrical services for offices, retail spaces, and commercial buildings. Minimal disruption guaranteed.",
-    features: ["Office Wiring", "Lighting Systems", "Emergency Power"],
+      "Real-time monitoring and control systems for industrial operations.",
+    features: ["Process Visualization", "Data Logging", "Alarm Management" , "Remote Monitoring"],
     color: "from-blue-400/20 to-cyan-400/10",
     border: "border-blue-400/30",
   },
   {
-    icon: "🏭",
-    title: "Industrial Solutions",
+    icon: "🖲️",
+    title: "HMI Design & Development",
     description:
-      "Heavy-duty electrical installations and maintenance for factories, warehouses, and industrial facilities.",
-    features: ["Motor Wiring", "Control Panels", "Load Management"],
+      "User-friendly operator interfaces for machine and process control.",
+    features: ["Touchscreen Design", "Multi-language Support", "Process Visualization", "Operator Control"],
     color: "from-purple-400/20 to-pink-400/10",
     border: "border-purple-400/30",
   },
   {
     icon: "⚡",
-    title: "Panel Upgrades",
+    title: "VFD Installation & Commissioning",
     description:
-      "Upgrade outdated electrical panels to safely handle modern power demands. Fast, certified installations.",
-    features: ["Circuit Breakers", "Load Centers", "Safety Switches"],
+      "Energy-efficient motor control solutions for industrial applications.",
+    features: ["Drive Configuration", "Motor Optimization", "Energy Saving", "Speed Control"],
     color: "from-yellow-400/20 to-green-400/10",
     border: "border-yellow-400/30",
   },
   {
-    icon: "💡",
-    title: "Lighting Installation",
+    icon: "🔲",
+    title: "Control Panel Manufacturing",
     description:
-      "Indoor and outdoor lighting solutions — from LED retrofits to smart lighting systems.",
-    features: ["LED Lighting", "Smart Controls", "Outdoor Fixtures"],
+      "Custom-built industrial control panels designed according to project requirements.",
+    features: ["MCC Panels", "PCC Panels", "PLC Panels" , "VFD Panels"],
     color: "from-green-400/20 to-teal-400/10",
     border: "border-green-400/30",
   },
   {
-    icon: "🔧",
-    title: "Repair & Maintenance",
+    icon: "🛠️",
+    title: "Electrical Maintenance & Troubleshooting",
     description:
-      "Quick diagnosis and repair of electrical faults, short circuits, and power outages. 24/7 emergency service.",
-    features: ["Fault Finding", "Rewiring", "Emergency Calls"],
+      "Comprehensive support to ensure uninterrupted industrial operations.",
+    features: ["Breakdown Support", "Preventive Maintenance", "System Diagnostics" , "Emergency Services"],
     color: "from-red-400/20 to-orange-400/10",
     border: "border-red-400/30",
   },
@@ -172,11 +172,11 @@ export default function Services() {
             What We Offer
           </span>
           <h2 className="text-4xl sm:text-5xl font-black text-white mb-4">
-            Our <span className="text-yellow-400">Electrical</span> Services
+            Our <span className="text-yellow-400">Automation </span> Services
+            
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            From simple repairs to complex industrial installations, we handle every electrical
-            need with precision, safety, and professionalism.
+            Complete industrial automation and electrical engineering solutions designed to improve efficiency, safety, and process control.
           </p>
         </div>
 

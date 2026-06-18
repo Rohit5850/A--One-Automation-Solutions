@@ -7,8 +7,8 @@ const reasons = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
       </svg>
     ),
-    title: "Fully Licensed & Certified",
-    desc: "All our electricians hold valid licenses and regularly update their certifications to meet current safety codes.",
+    title: "Certified Automation Experts",
+    desc: "Experienced engineers specializing in PLC, SCADA, HMI, VFD and industrial control systems.",
   },
   {
     icon: (
@@ -16,8 +16,8 @@ const reasons = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
-    title: "24/7 Emergency Service",
-    desc: "Electrical emergencies don't wait for business hours. Our team is on call round the clock to respond fast.",
+    title: "24/7 Technical Support",
+    desc: "Quick troubleshooting and technical assistance to minimize downtime.",
   },
   {
     icon: (
@@ -25,8 +25,8 @@ const reasons = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z" />
       </svg>
     ),
-    title: "Transparent Pricing",
-    desc: "Get upfront quotes with zero hidden fees. We believe in honest pricing that respects your budget.",
+    title: "Cost-Effective Solutions",
+    desc: "Customized automation systems that maximize productivity while reducing operational costs.",
   },
   {
     icon: (
@@ -34,8 +34,8 @@ const reasons = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
       </svg>
     ),
-    title: "5-Star Rated Service",
-    desc: "Consistently rated 5 stars by our clients for quality workmanship, punctuality, and professionalism.",
+    title: "Advanced Technology",
+    desc: "Using industry-leading automation platforms and modern engineering practices.",
   },
   {
     icon: (
@@ -44,8 +44,8 @@ const reasons = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
       </svg>
     ),
-    title: "Modern Equipment",
-    desc: "We invest in the latest tools and technologies to diagnose problems faster and deliver better results.",
+    title: "End-to-End Project Execution",
+    desc: "From planning and design to commissioning and support.",
   },
   {
     icon: (
@@ -53,8 +53,8 @@ const reasons = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9" />
       </svg>
     ),
-    title: "Workmanship Warranty",
-    desc: "All our work comes with a warranty. If something isn't right, we come back and fix it — no questions asked.",
+    title: "Quality & Reliability",
+    desc: "Robust systems designed for long-term industrial performance.",
   },
 ];
 
@@ -89,12 +89,11 @@ export default function WhyUs() {
             Why Choose Us
           </span>
           <h2 className="text-4xl sm:text-5xl font-black text-white mb-4">
-            The <span className="text-yellow-400">Perfect</span> Choice <br />
-            for Electrical Work
+            The Right Partner for <br /> <span className="text-yellow-400"> Industrial Automation </span>
+            
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            We don't just complete jobs — we build lasting relationships founded on trust,
-            quality, and unwavering commitment to your safety.
+           We deliver reliable automation solutions tailored to your industrial requirements. From system design and programming to installation and maintenance, we ensure seamless operation and long-term performance.
           </p>
         </div>
 
@@ -130,10 +129,10 @@ export default function WhyUs() {
           }`}
         >
           <h3 className="text-white text-3xl font-black mb-3">
-            Ready to Get Started?
+            Ready to Automate Your Industry?
           </h3>
           <p className="text-gray-400 mb-6 max-w-xl mx-auto">
-            Call us now for a free consultation and quote. Most jobs scheduled within 24 hours.
+            Discuss your automation requirements with our experts and get a customized solution for your business.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
@@ -143,7 +142,7 @@ export default function WhyUs() {
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M6.62 10.79a15.45 15.45 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.27 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.26 1.1z" />
               </svg>
-              Call Now — Free Quote
+              Call Now
             </a>
             <button
               onClick={() =>
@@ -151,7 +150,7 @@ export default function WhyUs() {
               }
               className="inline-flex items-center justify-center gap-2 border-2 border-yellow-400/40 hover:border-yellow-400 text-white hover:text-yellow-400 font-semibold px-8 py-4 rounded-full text-base transition-all duration-300"
             >
-              Send a Message
+              Request a Quote
             </button>
           </div>
         </div>

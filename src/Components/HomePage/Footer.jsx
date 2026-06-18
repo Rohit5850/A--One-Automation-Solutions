@@ -17,8 +17,7 @@ export default function Footer() {
                 <img src={logo} alt="footer-logo" className='h-[90px]'/>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed mb-6 max-w-sm">
-              Professional electrical services across Indore since 2012. Licensed, insured, and
-              committed to delivering safe, high-quality work every time.
+              A-One Automation Solutions is a leading provider of industrial automation, PLC programming, SCADA systems, HMI development, VFD commissioning, control panel manufacturing, and electrical engineering services.
             </p>
             <div className="flex gap-3">
               {[

@@ -150,20 +150,19 @@ export default function HeroSection() {
                 className="block text-white"
                 style={{ fontSize: "clamp(2.2rem,4.5vw,3.5rem)" }}
               >
-                Perfect Electrical
+                Smart Industrial 
               </span>
               <span
                 className="block text-blue-400"
                 style={{ fontSize: "clamp(2.2rem,4.5vw,3.5rem)" }}
               >
-                Solutions
+                Automation Solutions
               </span>
             </h1>
 
             {/* Subheading */}
             <p className="text-slate-400 text-base leading-relaxed max-w-md mb-9">
-              Professional Control Panel Manufacturing, PLC Programming, VFD
-              Solutions, and Industrial Automation Services in Madhya Pradesh.
+              A-One Automation Solutions specializes in PLC Programming, SCADA Development, HMI Design, VFD Commissioning, Control Panel Manufacturing, and Industrial Electrical Solutions. We help industries improve productivity, efficiency, and process reliability through advanced automation technologies.
             </p>
 
             {/* CTA buttons */}
@@ -175,7 +174,7 @@ export default function HeroSection() {
                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M6.62 10.79a15.45 15.45 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.27 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.26 1.1z" />
                 </svg>
-                Call Now
+                Get Free Consultation
               </a>
 
               <a

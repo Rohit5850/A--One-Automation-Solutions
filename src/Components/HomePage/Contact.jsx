@@ -39,10 +39,10 @@ export default function Contact() {
             Get In Touch
           </span>
           <h2 className="text-4xl sm:text-5xl font-black text-white mb-4">
-            Request a <span className="text-yellow-400">Free Quote</span>
+            Request a <span className="text-yellow-400">Free Consultation</span>
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            Tell us about your project and we'll get back to you within 2 hours with a detailed, no-obligation quote.
+            Tell us about your project requirements and our automation experts will provide the right solution for your business.
           </p>
         </div>
 
@@ -72,7 +72,7 @@ export default function Contact() {
                     </svg>
                   ),
                   label: "Email Us",
-                  value: "info@perfectelectricalsolutions.co.in",
+                  value: "info@aoneautomationsolutions.com",
                   sub: "We reply within 2 hours",
                 },
                 {

@@ -104,21 +104,17 @@ export default function About() {
             }`}
           >
             <span className="inline-flex items-center gap-2 bg-yellow-400/10 border border-yellow-400/30 rounded-full px-4 py-2 text-yellow-400 text-sm font-medium mb-4">
-              About Us
+              About A-One
             </span>
             <h2 className="text-4xl sm:text-5xl font-black text-white mb-6">
-              Trusted Electricians <br />
-              <span className="text-yellow-400">Since 2012</span>
+              Trusted Automation Experts  <br />
+              <span className="text-yellow-400">Since 2015</span>
             </h2>
             <p className="text-gray-400 leading-relaxed mb-6">
-              Perfect Electrical Solutions was born out of a passion for safe, reliable electrical
-              work. Based in Indore, we've grown from a two-man team to a certified crew of expert
-              electricians trusted by homeowners, businesses, and industries alike.
+             A-One Automation Solutions provides innovative industrial automation and electrical engineering services across multiple industries. Our expertise includes PLC programming, SCADA development, HMI design, VFD commissioning, and custom control panel manufacturing.
             </p>
             <p className="text-gray-400 leading-relaxed mb-8">
-              We believe every client deserves personalized attention, transparent pricing, and work
-              done right the first time. Our technicians are fully licensed, regularly trained on
-              latest standards, and equipped with modern tools to handle any electrical challenge.
+              We focus on delivering reliable, scalable, and efficient solutions that help businesses improve productivity, reduce downtime, and optimize operations.
             </p>
 
             {/* Values grid */}
