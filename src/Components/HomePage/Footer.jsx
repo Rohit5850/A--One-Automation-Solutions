@@ -1,3 +1,5 @@
+import logo from '../../assets/logo_animated_white.svg'
+
 export default function Footer() {
   const scrollTo = (id) => {
     const el = document.getElementById(id);
@@ -11,18 +13,8 @@ export default function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="flex items-center gap-3 mb-5">
-              <div className="bg-yellow-400 rounded-full w-10 h-10 flex items-center justify-center shadow-lg shadow-yellow-400/40">
-                <svg className="w-6 h-6 text-gray-900" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-              </div>
-              <div>
-                <p className="text-white font-extrabold text-lg leading-tight">
-                  Perfect <span className="text-yellow-400">Electrical</span>
-                </p>
-                <p className="text-gray-500 text-xs tracking-widest uppercase">Solutions</p>
-              </div>
+            <div className="footer-logo">
+                <img src={logo} alt="footer-logo" className='h-[90px]'/>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed mb-6 max-w-sm">
               Professional electrical services across Indore since 2012. Licensed, insured, and

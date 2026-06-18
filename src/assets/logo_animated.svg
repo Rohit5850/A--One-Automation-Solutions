@@ -1,0 +1,139 @@
+<svg viewBox="0 0 900 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e63d6"/>
+      <stop offset="100%" stop-color="#4da6ff"/>
+    </linearGradient>
+    <linearGradient id="redSwoosh" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4d4d"/>
+      <stop offset="100%" stop-color="#ff7a7a"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .anim-swoosh, .anim-mountain, .anim-one, .anim-arm, .anim-gripper, .anim-gear, .anim-automation, .anim-solutions {
+      opacity: 0;
+    }
+
+    .anim-swoosh {
+      animation: slideFromLeft 0.7s cubic-bezier(0.16,1,0.3,1) 0.05s forwards;
+    }
+    .anim-mountain {
+      transform-origin: 150px 171px;
+      animation: growUp 0.7s cubic-bezier(0.16,1,0.3,1) 0.15s forwards;
+    }
+    .anim-one {
+      animation: slideFromBelow 0.7s cubic-bezier(0.16,1,0.3,1) 0.35s forwards;
+    }
+    .anim-arm {
+      animation: dropIn 0.7s cubic-bezier(0.16,1,0.3,1) 0.45s forwards;
+    }
+    .anim-gripper {
+      animation: fadeIn 0.4s ease-out 0.85s forwards;
+    }
+    .anim-gear {
+      transform-origin: 344px 165px;
+      animation: popIn 0.55s cubic-bezier(0.34,1.56,0.64,1) 0.95s forwards;
+    }
+    .anim-automation {
+      animation: slideFromRight 0.7s cubic-bezier(0.16,1,0.3,1) 1.15s forwards;
+    }
+    .anim-solutions {
+      animation: slideFromBottom 0.7s cubic-bezier(0.16,1,0.3,1) 1.35s forwards;
+    }
+
+    @keyframes slideFromLeft {
+      from { opacity: 0; transform: translateX(-70px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes growUp {
+      from { opacity: 0; transform: scale(0.4); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+    @keyframes slideFromBelow {
+      from { opacity: 0; transform: translateY(35px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes dropIn {
+      from { opacity: 0; transform: translate(25px, -30px); }
+      to   { opacity: 1; transform: translate(0,0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+    @keyframes slideFromRight {
+      from { opacity: 0; transform: translateX(100px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes slideFromBottom {
+      from { opacity: 0; transform: translateY(65px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <g transform="translate(0,6)">
+
+    <!-- Red swoosh (comes in first, from the left) -->
+    <g class="anim-swoosh">
+      <path d="M60 168 Q190 130 350 162 Q210 188 60 168 Z" fill="url(#redSwoosh)" opacity="0.9"/>
+    </g>
+
+    <!-- Mountain/A shape -->
+    <g class="anim-mountain">
+      <path d="M150 30 L210 165 L185 165 L150 90 L115 165 L90 165 Z" fill="#ffffff"/>
+    </g>
+
+    <!-- ONE text -->
+    <g class="anim-one">
+      <text x="80" y="217" font-family="Arial, sans-serif" font-weight="900" font-size="80" fill="#ffffff" letter-spacing="5">ONE</text>
+    </g>
+
+    <!-- Robotic arm -->
+    <g class="anim-arm" stroke="url(#accent)" stroke-width="7" fill="none" stroke-linecap="round">
+      <circle cx="222" cy="65" r="11" fill="#1e63d6"/>
+      <line x1="222" y1="65" x2="268" y2="90"/>
+      <circle cx="268" cy="90" r="10" fill="#1e63d6"/>
+      <line x1="268" y1="90" x2="293" y2="128"/>
+    </g>
+
+    <!-- gripper -->
+    <g class="anim-gripper">
+      <path d="M278 128 h30 v-8 l-8 -8 m8 8 l8 -8 M278 128 l-8 -8 m8 8 l-8 8 M278 128 v8 l8 8 m-8 -8 l-8 8"
+            stroke="url(#accent)" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- gear box accent -->
+    <g class="anim-gear">
+      <rect x="320" y="135" width="48" height="48" rx="7" fill="url(#accent)"/>
+      <g transform="translate(344,159)" fill="#ffffff">
+        <circle r="6.5"/>
+        <g>
+          <rect x="-2.5" y="-15" width="5" height="8"/>
+          <rect x="-2.5" y="7" width="5" height="8"/>
+          <rect x="-15" y="-2.5" width="8" height="5"/>
+          <rect x="7" y="-2.5" width="8" height="5"/>
+          <rect x="-12" y="-12" width="5" height="6.5" transform="rotate(45 -9.5 -8.5)"/>
+          <rect x="7" y="-12" width="5" height="6.5" transform="rotate(-45 9.5 -8.5)"/>
+          <rect x="-12" y="5.5" width="5" height="6.5" transform="rotate(-45 -9.5 8.5)"/>
+          <rect x="7" y="5.5" width="5" height="6.5" transform="rotate(45 9.5 8.5)"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- AUTOMATION text - slides in from the right -->
+    <g class="anim-automation">
+      <text x="400" y="100" font-family="Arial, sans-serif" font-weight="700" font-size="42" fill="#ffffff" letter-spacing="3">AUTOMATION</text>
+    </g>
+
+    <!-- SOLUTIONS text - slides in from the bottom -->
+    <g class="anim-solutions">
+      <text x="400" y="155" font-family="Arial, sans-serif" font-weight="700" font-size="42" fill="#ffffff" letter-spacing="3">SOLUTIONS</text>
+    </g>
+
+  </g>
+</svg>

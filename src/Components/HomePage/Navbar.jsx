@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-
+import logo from '../../assets/logo_animated_white_1.svg'
 const navLinks = ["Home", "Services", "About", "Why Us", "Testimonials", "Contact"];
 
 export default function Navbar() {
@@ -29,20 +29,8 @@ export default function Navbar() {
       <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Logo */}
         <div className="flex items-center gap-3 cursor-pointer" onClick={() => scrollTo("home")}>
-          <div className="relative w-10 h-10 flex items-center justify-center">
-            <div className="absolute inset-0 bg-yellow-400 rounded-full animate-ping opacity-20" />
-            <div className="relative bg-yellow-400 rounded-full w-10 h-10 flex items-center justify-center shadow-lg shadow-yellow-400/40">
-              <svg className="w-6 h-6 text-gray-900" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
-            </div>
-          </div>
-          <div>
-            <p className="text-white font-extrabold text-lg leading-tight tracking-wide">
-              Perfect <span className="text-yellow-400">Electrical</span>
-            </p>
-            <p className="text-gray-400 text-xs tracking-widest uppercase">Solutions</p>
-          </div>
+         {/* <Image /> */}
+         <img src={logo} alt="Logo" className="w-auto h-[100px]" />
         </div>
 
         {/* Desktop Links */}
